@@ -153,17 +153,17 @@ msgstr "Sistēmas rīki un utilītas"
 #: garcon/garcon-menu.c:747
 #, c-format
 msgid "File \"%s\" not found"
-msgstr "Fails „%s” nav atrasts"
+msgstr "Datne „%s” nav atrasts"
 
 #: garcon/garcon-menu-parser.c:282
 #, c-format
 msgid "Could not load menu file data from %s: %s"
-msgstr "Neizdevās ielādēt izvēlnes faila datus no %s: %s"
+msgstr "Neizdevās ielādēt izvēlnes datnes datus no %s: %s"
 
 #: garcon/garcon-menu-parser.c:289
 #, c-format
 msgid "Could not load menu file data from %s"
-msgstr "Neizdevās ielādēt izvēlnes faila datus no %s"
+msgstr "Neizdevās ielādēt izvēlnes datnes datus no %s"
 
 #: garcon-gtk/garcon-gtk-menu.c:424
 #, c-format
