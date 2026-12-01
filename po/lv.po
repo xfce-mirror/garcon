@@ -146,7 +146,7 @@ msgstr "Sistēmas rīki un utilītas"
 #: ../garcon/garcon-menu.c:716
 #, c-format
 msgid "File \"%s\" not found"
-msgstr "Datne „%s” nav atrasts"
+msgstr "Datne „%s” nav atrasta"
 
 #: ../garcon/garcon-menu-parser.c:277
 #, c-format
