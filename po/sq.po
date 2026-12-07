@@ -74,7 +74,7 @@ msgstr "Shëndet"
 
 #: data/xfce/xfce-health.desktop.in:7
 msgid "Applications related to physical or mental health and fitness"
-msgstr ""
+msgstr "Aplikacione të lidhura me shëndet fizik ose mendor dhe kalitje"
 
 #: data/xfce/xfce-multimedia.desktop.in:6
 msgid "Multimedia"
