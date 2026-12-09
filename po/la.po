@@ -1,0 +1,184 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the garcon.master package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Garcon\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-04-15 00:45+0200\n"
+"PO-Revision-Date: 2013-07-02 20:32+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/garcon/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/xfce/xfce-accessories.desktop.in:6
+msgid "Accessories"
+msgstr "Accessōriae"
+
+#: data/xfce/xfce-accessories.desktop.in:7
+msgid "Common desktop tools and applications"
+msgstr "Instrūmenta et applicātiōnēs commūnēs mēnsae"
+
+#: data/xfce/xfce-development.desktop.in:6
+msgid "Development"
+msgstr "Creātiō programmatum"
+
+#: data/xfce/xfce-development.desktop.in:7
+msgid "Software development tools"
+msgstr "Instrūmenta ad programmata creanda"
+
+#: data/xfce/xfce-education.desktop.in:6
+msgid "Education"
+msgstr "Educātiō"
+
+#: data/xfce/xfce-education.desktop.in:7
+msgid "Educational software"
+msgstr "Applicātiōnēs educātiōnis"
+
+#: data/xfce/xfce-games.desktop.in:6
+msgid "Games"
+msgstr "Lūdī"
+
+#: data/xfce/xfce-games.desktop.in:7
+msgid "Games, puzzles, and other fun software"
+msgstr "Lūdī, aenigmata et aliae iūcundae applicātiōnēs"
+
+#: data/xfce/xfce-graphics.desktop.in:6
+msgid "Graphics"
+msgstr "Graphica"
+
+#: data/xfce/xfce-graphics.desktop.in:7
+msgid "Graphics creation and manipulation applications"
+msgstr "Applicātiōnēs ad imāginēs creandās et mūtandās"
+
+#: data/xfce/xfce-hardware.desktop.in:6
+msgid "Hardware"
+msgstr "Apparātūs"
+
+#: data/xfce/xfce-hardware.desktop.in:7
+msgid "Settings for several hardware devices"
+msgstr "Optiōnēs variōrum apparātuum"
+
+#: data/xfce/xfce-health.desktop.in:6
+msgid "Health"
+msgstr "Valētūdō"
+
+#: data/xfce/xfce-health.desktop.in:7
+msgid "Applications related to physical or mental health and fitness"
+msgstr "Applicātiōnēs dē valētūdine corporis aut animī et dē exercitātiōne"
+
+#: data/xfce/xfce-multimedia.desktop.in:6
+msgid "Multimedia"
+msgstr "Imāginēs et sonī"
+
+#: data/xfce/xfce-multimedia.desktop.in:7
+msgid "Audio and video players and editors"
+msgstr "Reprōductōri vīsiōnum, sonōrum et mūtātori"
+
+#: data/xfce/xfce-network.desktop.in:6
+msgid "Internet"
+msgstr "Interēte"
+
+#: data/xfce/xfce-network.desktop.in:7
+msgid "Applications for Internet access"
+msgstr "Applicātiōnēs ad Interrēte adhibendum"
+
+#: data/xfce/xfce-office.desktop.in:6
+msgid "Office"
+msgstr "Officium"
+
+#: data/xfce/xfce-office.desktop.in:7
+msgid "Office and productivity applications"
+msgstr "Applicātiōnēs ad opera efficienda"
+
+#: data/xfce/xfce-other.desktop.in:6
+msgid "Other"
+msgstr "Alia"
+
+#: data/xfce/xfce-other.desktop.in:7
+msgid "Applications that don't fit into other categories"
+msgstr "Applicātiōnēs quae ad aliās catēgoriās nōn pertinent"
+
+#: data/xfce/xfce-personal.desktop.in:6
+msgid "Personal"
+msgstr "Optiōnēs Persōnālis"
+
+#: data/xfce/xfce-personal.desktop.in:7
+msgid "Personal settings"
+msgstr "Optiōnēs persōnālēs"
+
+#: data/xfce/xfce-science.desktop.in:6
+msgid "Science"
+msgstr "Scientia"
+
+#: data/xfce/xfce-science.desktop.in:7
+msgid "Scientific software"
+msgstr "Applicātiōnēs scientiae"
+
+#: data/xfce/xfce-screensavers.desktop.in:6
+msgid "Screensavers"
+msgstr "Scrīniī servātorēs"
+
+#: data/xfce/xfce-screensavers.desktop.in:7
+msgid "Screensaver applets"
+msgstr "Parvae applicātiōnēs servātōris scrīniī"
+
+#: data/xfce/xfce-settings.desktop.in:6
+msgid "Settings"
+msgstr "Optiōnēs"
+
+#: data/xfce/xfce-settings.desktop.in:7
+msgid "Desktop and system settings applications"
+msgstr "Applicātiōnēs ad optiōnēs mēnsae et systēmatis mūtandās"
+
+#: data/xfce/xfce-system.desktop.in:6
+msgid "System"
+msgstr "Systēma"
+
+#: data/xfce/xfce-system.desktop.in:7
+msgid "System tools and utilities"
+msgstr "Instrūmenta systēmatis et applicātiōnēs ūtilēs"
+
+#: garcon/garcon-menu.c:747
+#, c-format
+msgid "File \"%s\" not found"
+msgstr "Plica \"%s\" nōn inventa est"
+
+#: garcon/garcon-menu-parser.c:282
+#, c-format
+msgid "Could not load menu file data from %s: %s"
+msgstr "Data plicae indicis ex %s legere nōn potuit: %s"
+
+#: garcon/garcon-menu-parser.c:289
+#, c-format
+msgid "Could not load menu file data from %s"
+msgstr "Data plicae indicis ex %s legere nōn potuit"
+
+#: garcon-gtk/garcon-gtk-menu.c:424
+#, c-format
+msgid "Failed to execute command \"%s\"."
+msgstr "Mandātum \"%s\" exsequī nōn potuit."
+
+#: garcon-gtk/garcon-gtk-menu.c:450
+msgid "Launch Error"
+msgstr "Error in incipiendō"
+
+#: garcon-gtk/garcon-gtk-menu.c:451
+msgid ""
+"Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
+" edit menu items."
+msgstr "Programma \"xfce-desktop-item-edit\" incipere nōn potuit. Hoc programma necessārium est ut rēs indicis creentur et mūtentur."
+
+#: garcon-gtk/garcon-gtk-menu.c:452
+msgid "_Close"
+msgstr "_Claude"
+
+#: garcon-gtk/garcon-gtk-menu.c:601
+msgid "Failed to load the applications menu"
+msgstr "Indicem applicātiōnum legere nōn potuit"
