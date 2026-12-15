@@ -1,3 +1,51 @@
+4.21.1 (2026-12-15)
+======
+- I18n: Update po/LINGUAS list
+- gobject-linter: Fix use_g_source_once
+- gobject-linter: Fix use_g_set_str
+- gobject-linter: Fix use_explicit_default_flags
+- build: Bump requirements for Xfce 4.22
+- Remove G_GNUC_CONST
+- cppcheck: Fix unreachableCode in test-menu-parser
+- Remove dead code
+- Do not compare gboolean to TRUE or FALSE
+- scan-build: Update false positive file after clang version bump
+- cppcheck: Fix nullPointer
+- cppcheck: Fix nullPointerRedundantCheck
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix unreachableCode
+- gobject-linter: Fix property_enum_coverage
+- gobject-linter: Fix matching_declare_define
+- gobject-linter: Fix missing_autoptr_cleanup
+- Remove _garcon_g_s?list_free_full
+- gobject-linter: Fix use_clear_functions
+- Add missing chain up to parent class
+- I18n: Update po/LINGUAS list
+- data: Add HealthFitness category to app menu
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- Fix XfceRc leak in garcon_menu_directory_new
+- Update README after switchover to meson
+- Remove autotools build
+- appmenu: Group text editor with other accessories
+- appmenu: Add text editor to default app section
+- menu-item: Fix string leaks in garcon_menu_item_reload_from_file
+- meson-build: Use configure_file() to generate GNU visibility files
+- Translation Updates:
+  Albanian, Amharic, Arabic, Armenian, Armenian (Armenia), Asturian,
+  Basque, Belarusian, Bengali, Bulgarian, Catalan, Chinese (China),
+  Chinese (Hong Kong), Chinese (Taiwan), Croatian, Czech, Danish,
+  Dutch, Eastern Armenian, English (Australia), English (United
+  Kingdom), Esperanto, Estonian, Finnish, French, Galician, Georgian,
+  German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian,
+  Interlingue, Italian, Japanese, Kabyle, Kazakh, Korean, Lao, Latin,
+  Latvian, Lithuanian, Malay, Norwegian Bokmål, Norwegian Nynorsk,
+  Occitan (post 1500), Panjabi (Punjabi), Polish, Portuguese,
+  Portuguese (Brazil), Romanian, Russian, Serbian, Sinhala, Slovak,
+  Slovenian, Spanish, Swedish, Telugu, Thai, Turkish, Ukrainian,
+  Uyghur, Uzbek, Uzbek (Latin), Vietnamese, Welsh
+
 4.21.0 (2025-03-23)
 ======
 - build: Automate copyright year management
