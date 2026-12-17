@@ -20,27 +20,27 @@ msgstr ""
 
 #: data/xfce/xfce-accessories.desktop.in:6
 msgid "Accessories"
-msgstr "Қалыпты"
+msgstr "Керек-жарақтар"
 
 #: data/xfce/xfce-accessories.desktop.in:7
 msgid "Common desktop tools and applications"
-msgstr "Жұмыс үстелінің қалыпты құралдары"
+msgstr "Жұмыс үстелінде жиі қолданылатын саймандар мен қолданбалар"
 
 #: data/xfce/xfce-development.desktop.in:6
 msgid "Development"
-msgstr "Өндіру"
+msgstr "Әзірлеу"
 
 #: data/xfce/xfce-development.desktop.in:7
 msgid "Software development tools"
-msgstr "Бағдарламалық қамтаны өндіру құралдары"
+msgstr "Бағдарламалық қамтаманы әзірлеу саймандары"
 
 #: data/xfce/xfce-education.desktop.in:6
 msgid "Education"
-msgstr "Білім алу"
+msgstr "Білім беру"
 
 #: data/xfce/xfce-education.desktop.in:7
 msgid "Educational software"
-msgstr "Білім алу бағдарламалары"
+msgstr "Білім беруге арналған бағдарламалық қамтама"
 
 #: data/xfce/xfce-games.desktop.in:6
 msgid "Games"
@@ -48,23 +48,23 @@ msgstr "Ойындар"
 
 #: data/xfce/xfce-games.desktop.in:7
 msgid "Games, puzzles, and other fun software"
-msgstr "Ойындар"
+msgstr "Ойындар, басқатырғыштар және басқа да ойын-сауық бағдарламалары"
 
 #: data/xfce/xfce-graphics.desktop.in:6
 msgid "Graphics"
-msgstr "Бейнелеу"
+msgstr "Графика"
 
 #: data/xfce/xfce-graphics.desktop.in:7
 msgid "Graphics creation and manipulation applications"
-msgstr "Суреттерді жасау мен өндеу құралдары"
+msgstr "Графика жасауға және өңдеуге арналған қолданбалар"
 
 #: data/xfce/xfce-hardware.desktop.in:6
 msgid "Hardware"
-msgstr "Құрылғылар"
+msgstr "Аппараттық құралдар"
 
 #: data/xfce/xfce-hardware.desktop.in:7
 msgid "Settings for several hardware devices"
-msgstr "Кейбір құрылғылар үшін баптаулар"
+msgstr "Түрлі құрылғылардың баптаулары"
 
 #: data/xfce/xfce-health.desktop.in:6
 msgid "Health"
@@ -80,7 +80,7 @@ msgstr "Мультимедиа"
 
 #: data/xfce/xfce-multimedia.desktop.in:7
 msgid "Audio and video players and editors"
-msgstr "Аудио мен видео ойнату мен түзету құралдары"
+msgstr "Аудио және видео плеерлер мен өңдегіштер"
 
 #: data/xfce/xfce-network.desktop.in:6
 msgid "Internet"
@@ -88,15 +88,15 @@ msgstr "Интернет"
 
 #: data/xfce/xfce-network.desktop.in:7
 msgid "Applications for Internet access"
-msgstr "Интернетке қатынау қолданбалары"
+msgstr "Интернетке қол жеткізуге арналған қолданбалар"
 
 #: data/xfce/xfce-office.desktop.in:6
 msgid "Office"
-msgstr "Кеңселік"
+msgstr "Кеңсе"
 
 #: data/xfce/xfce-office.desktop.in:7
 msgid "Office and productivity applications"
-msgstr "Кеңселік мен өндіру құралдары"
+msgstr "Кеңсеге және жұмыс өнімділігін арттыруға арналған қолданбалар"
 
 #: data/xfce/xfce-other.desktop.in:6
 msgid "Other"
@@ -120,15 +120,15 @@ msgstr "Ғылым"
 
 #: data/xfce/xfce-science.desktop.in:7
 msgid "Scientific software"
-msgstr "Ғылыми бағдарламалар"
+msgstr "Ғылыми бағдарламалық қамтама"
 
 #: data/xfce/xfce-screensavers.desktop.in:6
 msgid "Screensavers"
-msgstr "Экранды қорғау"
+msgstr "Экран сақтағыштар"
 
 #: data/xfce/xfce-screensavers.desktop.in:7
 msgid "Screensaver applets"
-msgstr "Экранды қорғау құралдары"
+msgstr "Экран сақтағыш апплеттері"
 
 #: data/xfce/xfce-settings.desktop.in:6
 msgid "Settings"
@@ -136,45 +136,45 @@ msgstr "Баптаулар"
 
 #: data/xfce/xfce-settings.desktop.in:7
 msgid "Desktop and system settings applications"
-msgstr "Жұмыс үстелінің баптаулары"
+msgstr "Жұмыс үстелі мен жүйені баптауға арналған қолданбалар"
 
 #: data/xfce/xfce-system.desktop.in:6
 msgid "System"
-msgstr "Жүйелік"
+msgstr "Жүйе"
 
 #: data/xfce/xfce-system.desktop.in:7
 msgid "System tools and utilities"
-msgstr "Жүйелік құралдар"
+msgstr "Жүйелік саймандар мен утилиталар"
 
 #: garcon/garcon-menu.c:747
 #, c-format
 msgid "File \"%s\" not found"
-msgstr "\"%s\" файлы табылмады"
+msgstr "«%s» файлы табылмады"
 
 #: garcon/garcon-menu-parser.c:282
 #, c-format
 msgid "Could not load menu file data from %s: %s"
-msgstr "%s ішінен мәзір ақпаратын жүктеп алу мүмкін емес: %s"
+msgstr "Мәзір файлының деректерін «%s» ішінен жүктеу мүмкін болмады: %s"
 
 #: garcon/garcon-menu-parser.c:289
 #, c-format
 msgid "Could not load menu file data from %s"
-msgstr "%s ішінен мәзір ақпаратын жүктеп алу мүмкін емес"
+msgstr "Мәзір файлының деректерін «%s» ішінен жүктеу мүмкін болмады"
 
 #: garcon-gtk/garcon-gtk-menu.c:424
 #, c-format
 msgid "Failed to execute command \"%s\"."
-msgstr "\"%s\" командасын орындау сәтсіз аяқталды"
+msgstr "«%s» командасын орындау сәтсіз аяқталды."
 
 #: garcon-gtk/garcon-gtk-menu.c:450
 msgid "Launch Error"
-msgstr "Жөнелту қатесі"
+msgstr "Іске қосу қатесі"
 
 #: garcon-gtk/garcon-gtk-menu.c:451
 msgid ""
 "Unable to launch \"xfce-desktop-item-edit\", which is required to create and"
 " edit menu items."
-msgstr "\"xfce-desktop-item-edit\" жөнелту қатесі, ол мәзір элементтерін жасау және түзету үшін керек."
+msgstr "Мәзір элементтерін жасау және түзету үшін қажетті «xfce-desktop-item-edit» бағдарламасын іске қосу мүмкін емес."
 
 #: garcon-gtk/garcon-gtk-menu.c:452
 msgid "_Close"
