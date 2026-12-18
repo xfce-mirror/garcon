@@ -19,11 +19,11 @@ msgstr ""
 
 #: data/xfce/xfce-accessories.desktop.in:6
 msgid "Accessories"
-msgstr "Accessōriae"
+msgstr "Additāmenta"
 
 #: data/xfce/xfce-accessories.desktop.in:7
 msgid "Common desktop tools and applications"
-msgstr "Instrūmenta et applicātiōnēs commūnēs mēnsae"
+msgstr "Īnstrūmenta et applicātiōnēs mēnsae quae saepe adhibentur"
 
 #: data/xfce/xfce-development.desktop.in:6
 msgid "Development"
@@ -31,15 +31,15 @@ msgstr "Creātiō programmatum"
 
 #: data/xfce/xfce-development.desktop.in:7
 msgid "Software development tools"
-msgstr "Instrūmenta ad programmata creanda"
+msgstr "Īnstrūmenta ad programmata creanda"
 
 #: data/xfce/xfce-education.desktop.in:6
 msgid "Education"
-msgstr "Educātiō"
+msgstr "Ēducātiō"
 
 #: data/xfce/xfce-education.desktop.in:7
 msgid "Educational software"
-msgstr "Applicātiōnēs educātiōnis"
+msgstr "Applicātiōnēs ēducātiōnis"
 
 #: data/xfce/xfce-games.desktop.in:6
 msgid "Games"
@@ -79,11 +79,11 @@ msgstr "Imāginēs et sonī"
 
 #: data/xfce/xfce-multimedia.desktop.in:7
 msgid "Audio and video players and editors"
-msgstr "Reprōductōri vīsiōnum, sonōrum et mūtātori"
+msgstr "Reprōductōrēs et ēditōria sonōrum et pelliculārum"
 
 #: data/xfce/xfce-network.desktop.in:6
 msgid "Internet"
-msgstr "Interēte"
+msgstr "Interrēte"
 
 #: data/xfce/xfce-network.desktop.in:7
 msgid "Applications for Internet access"
@@ -91,11 +91,11 @@ msgstr "Applicātiōnēs ad Interrēte adhibendum"
 
 #: data/xfce/xfce-office.desktop.in:6
 msgid "Office"
-msgstr "Officium"
+msgstr "Officīna"
 
 #: data/xfce/xfce-office.desktop.in:7
 msgid "Office and productivity applications"
-msgstr "Applicātiōnēs ad opera efficienda"
+msgstr "Applicātiōnēs ad opera officīnae et alia opera efficienda"
 
 #: data/xfce/xfce-other.desktop.in:6
 msgid "Other"
@@ -107,7 +107,7 @@ msgstr "Applicātiōnēs quae ad aliās catēgoriās nōn pertinent"
 
 #: data/xfce/xfce-personal.desktop.in:6
 msgid "Personal"
-msgstr "Optiōnēs Persōnālis"
+msgstr "Optiōnēs persōnālēs"
 
 #: data/xfce/xfce-personal.desktop.in:7
 msgid "Personal settings"
@@ -127,7 +127,7 @@ msgstr "Scrīniī servātorēs"
 
 #: data/xfce/xfce-screensavers.desktop.in:7
 msgid "Screensaver applets"
-msgstr "Parvae applicātiōnēs servātōris scrīniī"
+msgstr "Miniapplicātiōnēs servātōris scrīniī"
 
 #: data/xfce/xfce-settings.desktop.in:6
 msgid "Settings"
@@ -143,7 +143,7 @@ msgstr "Systēma"
 
 #: data/xfce/xfce-system.desktop.in:7
 msgid "System tools and utilities"
-msgstr "Instrūmenta systēmatis et applicātiōnēs ūtilēs"
+msgstr "Īnstrūmenta systēmatis et applicātiōnēs ūtilēs"
 
 #: garcon/garcon-menu.c:747
 #, c-format
@@ -163,7 +163,7 @@ msgstr "Data plicae indicis ex %s legere nōn potuit"
 #: garcon-gtk/garcon-gtk-menu.c:424
 #, c-format
 msgid "Failed to execute command \"%s\"."
-msgstr "Mandātum \"%s\" exsequī nōn potuit."
+msgstr "Iussum \"%s\" exsequī nōn potuit."
 
 #: garcon-gtk/garcon-gtk-menu.c:450
 msgid "Launch Error"
